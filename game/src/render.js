@@ -586,8 +586,7 @@ export function createRenderer(canvas, fixed = false) {
     lines.forEach((line, i) => {
       text(line, 420, BAR_Y + 34 + i * 26, 20, PALETTE.dialogue);
     });
-    // Inventory strip.
-    text('Pack', INVENTORY.x, INVENTORY.y - 10, 16, PALETTE.muted, 'left', true);
+    // Inventory strip. (No label above it: it sat on the goal line.)
     for (let i = 0; i < INVENTORY.count; i += 1) {
       const x = INVENTORY.x + i * (INVENTORY.slot + INVENTORY.gap);
       const y = INVENTORY.y;
